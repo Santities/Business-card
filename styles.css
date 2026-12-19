@@ -1,0 +1,42 @@
+
+body {
+    margin: 20px;
+    font-family: "Trebuchet MS", Helvetica, Arial, sans-serif;
+    color: #111C16;
+}
+
+.me-img {
+    width: 150px;
+    border-radius: 8px;
+    transition: transform 0.25s ease;
+}
+
+.card {
+    width: 460px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+    background: #EBF2F0;
+    border-bottom: 6px solid #14281D;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(43, 40, 57, 0.70);
+        /* Makes any hover change animate smoothly over 0.25 seconds */
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card:hover {
+    /* Lifts the card up slightly */
+    transform: translateY(-5px);
+    /* Deepens the shadow to match the higher lift */
+    box-shadow: 0 14px 28px rgba(43, 40, 57, 0.43);
+    /* Brightens the bottom border accent */
+    border-bottom-color: #a992fa;
+}
+
+.card:hover .me-img {
+    transform: scale(1.04);
+}
